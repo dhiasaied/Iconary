@@ -8,7 +8,7 @@
 
 Iconary is an interactive 3D icon library. Every icon starts as one flat drawing. A *pack* then decides how it is made: sewn in thread, blown up in foil, cut from card, tiled, poured in enamel, and so on. Icons can be searched, recoloured, turned around and downloaded as SVG, PNG or a 3D model.
 
-The layout and mood are inspired by the [Font Awesome icons page](https://fontawesome.com/icons): bright flat cards with a thick edge, a large search field, a gallery of packs and a searchable grid. The icons, 3D models, code and texts are original, and the project is not affiliated with Font Awesome.
+The layout uses bright flat cards with a thick edge, a large search field, a gallery of packs and a searchable grid. The icons, 3D models, code and texts are original, and the project is not affiliated with Font Awesome.
 
 ## Project Objectives
 
